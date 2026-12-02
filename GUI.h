@@ -479,3 +479,10 @@ static void inputbox(int x, int y, int w, int h, wchar_t* buffer, int maxLen, in
 
     wcscpy_s(buffer, maxLen, _inputText);
 }
+bool button(int x1,int y1,int x2,int y2) {
+    if (mousex()>=x1 && mousex()<=x2 && mousey()>=y1 && mousey()<=y2 && mousedown()) {
+        return true;
+    }else {
+        return false;
+    }
+}
